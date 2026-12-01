@@ -934,18 +934,18 @@
       <span>rag &amp; retrieval</span>
       <span>mlops</span>
       <span>vision-language models</span>
-      <span>forecasting</span>
+      <span>backend systems</span>
       <span>voice ai</span>
-      <span>neural decoding</span>
+      <span>llm evaluation</span>
     </div>
     <div class="marquee-half">
       <span>multi-agent systems</span>
       <span>rag &amp; retrieval</span>
       <span>mlops</span>
       <span>vision-language models</span>
-      <span>forecasting</span>
+      <span>backend systems</span>
       <span>voice ai</span>
-      <span>neural decoding</span>
+      <span>llm evaluation</span>
     </div>
   </div>
 </div>
@@ -957,7 +957,7 @@
     <h2 class="section-title">Who I am &amp; what I <em class="serif">build</em></h2>
     <div class="about-grid fade-in">
       <div class="about-text">
-        <p>I'm <strong>Raghav Gali</strong>, an AI/ML Engineer with a Master's in Data Science from Northeastern University. I'm currently a Machine Learning Engineer at <strong>Squark AI</strong>, working on Seer, a production AutoML platform, and was previously an ML Intern at <strong>Transformly AI</strong>, where I led SKU rationalization on ~50k SKUs and built churn models deployed behind FastAPI services.</p>
+        <p>I'm <strong>Raghav Gali</strong>, an AI/ML Engineer with a Master's in Data Science from Northeastern University. I'm currently a Machine Learning Engineer at <strong>Squark AI</strong>, working on Seer, a production AutoML platform, and was previously an ML Intern at <strong>Transformly AI</strong>, where I was the primary contributor on SKU rationalization across 50K+ SKUs and built a churn model served through a FastAPI endpoint.</p>
         <p>I work at the intersection of <strong>applied research and engineering</strong>: fine-tuning vision-language models, building multi-agent RAG platforms, and shipping end-to-end MLOps pipelines with real evaluation gates rather than hand-waving.</p>
         <p>I care about making machine learning <strong>reliable, observable, and fast</strong>: from Dask-scale feature pipelines to Cloud Run deployments with model registries, rollback workflows, and meaningful quality metrics.</p>
       </div>
@@ -968,11 +968,11 @@
         </div>
         <div class="highlight-card">
           <h4>Generative AI &amp; LLMs</h4>
-          <p>Deep expertise in fine-tuning, RAG architectures, and deploying large language models in enterprise environments.</p>
+          <p>Fine-tuned a vision-language model with LoRA on multiple GPUs, and shipped a live RAG assistant whose releases are gated on RAGAS evals.</p>
         </div>
         <div class="highlight-card">
           <h4>End-to-End MLOps</h4>
-          <p>Cloud Run deployments, 20+ GitHub Actions workflows, model registries with rollback, W&amp;B tracing, and Dask-based feature pipelines at SKU scale.</p>
+          <p>Cloud Run deployments, 20 GitHub Actions workflows, model registries with rollback, W&amp;B tracing, and Dask-based feature pipelines at SKU scale.</p>
         </div>
       </div>
     </div>
@@ -991,13 +991,14 @@
         <div class="exp-body">
           <h3>Machine Learning Engineer</h3>
           <div class="exp-company">Squark AI · Remote</div>
-          <p>Working on Seer, Squark's automated ML platform: a production AutoML pipeline that trains on datasets up to ~3.7M rows and ~150 features across three model backends. Took over clustering / feature-reduction R&amp;D mid-handoff: mapped the 6-stage containerized pipeline end-to-end, diagnosed why the prior clustering-based feature reducer capped below baseline, and reframed the work around training-time reduction with AUC as a guardrail, a two-track plan adopted by the project lead.</p>
+          <p>Working on Seer, Squark's AutoML platform: a 6-stage containerized training pipeline with H2O, AutoGluon and Yggdrasil backends, on datasets up to ~3.7M rows. Wrote a Python evaluation harness on AWS that runs a proposed clustering feature through the production pipeline without touching production code. Caught a 5% lift as a false positive from its measurement error, then showed the feature hurt some models by up to 12.75% with no measurable gain; leadership approved not adding it. Reworked the model-handler registry to load each ML framework on first use, and removed over 1,600 lines of unreachable code across 4 merged PRs.</p>
           <div class="exp-tags">
             <span class="tag">Python</span>
             <span class="tag">scikit-learn</span>
-            <span class="tag">AutoML</span>
-            <span class="tag">Clustering</span>
-            <span class="tag">Dimensionality Reduction</span>
+            <span class="tag">H2O</span>
+            <span class="tag">AutoGluon</span>
+            <span class="tag">AWS</span>
+            <span class="tag">Docker</span>
           </div>
         </div>
       </div>
@@ -1007,7 +1008,7 @@
         <div class="exp-body">
           <h3>Machine Learning Intern</h3>
           <div class="exp-company">Transformly AI · Boston, MA</div>
-          <p>Primary contributor on a SKU rationalization POC for Stonewall Kitchen. Built Dask-based metadata workflows across 50K+ SKUs and ~5M scoped transaction records, cutting runtime from 120 minutes to seconds. Engineered 10+ behavioral features, ran 20+ UMAP + K-Means variations to produce 10 SKU value tiers, and identified $1M+ in annual margin opportunity. Also built a CatBoost 30-day churn model and shipped FastAPI inference services with async handling, retries, and timeout controls.</p>
+          <p>Primary contributor on a SKU rationalization POC for Stonewall Kitchen. Built Dask-based metadata workflows across 50K+ SKUs and ~5M scoped transaction records, cutting runtime from 120 minutes to 2 minutes. Engineered 10+ behavioral features, ran 20+ UMAP + K-Means variations to produce 10 SKU value tiers, and identified $1M+ in annual margin opportunity. Also built a CatBoost 30-day churn model and served it through an async FastAPI endpoint with retries and timeouts.</p>
           <div class="exp-tags">
             <span class="tag">Python</span>
             <span class="tag">Dask</span>
@@ -1024,7 +1025,7 @@
         <div class="exp-body">
           <h3>Data Scientist</h3>
           <div class="exp-company">Axon Electric Corporation · Bengaluru, India</div>
-          <p>Owned end-to-end analytics for B2B SKU demand and market drivers across ~2,000 SKUs and 3 sales channels. Engineered 15+ demand features (velocity, seasonality, promotion dependency) from ERP, sales, and inventory data, built PCA + K-Means segmentation into 5 revenue tiers, and delivered an XGBoost demand forecaster. Replaced manual reporting with automated cross-channel views and data-quality checks, reducing reporting latency from hours to minutes.</p>
+          <p>Owned end-to-end analytics for B2B SKU demand and market drivers across 2,000+ SKUs. Engineered 15+ demand features (velocity, seasonality, promotion dependency) from ERP, sales, and inventory data, built PCA + K-Means segmentation into 5 revenue tiers, and delivered an XGBoost demand forecaster. Replaced manual reporting with automated cross-channel views and data-quality checks, reducing reporting latency from hours to minutes.</p>
           <div class="exp-tags">
             <span class="tag">Python</span>
             <span class="tag">SQL</span>
@@ -1070,15 +1071,36 @@
 
     <details class="work-row fade-in">
       <summary>
-        <span class="work-name">FrontShiftAI</span>
-        <span class="work-domain">Multi-agent voice RAG platform</span>
-        <span class="work-proof"><b>cloud-deployed</b> · 19 tenants</span>
+        <span class="work-name">VisaWise</span>
+        <span class="work-domain">Eval-gated RAG</span>
+        <span class="work-proof"><b>0.92 faithfulness</b> · live</span>
         <span class="work-toggle">+</span>
       </summary>
       <div class="work-body">
         <div>
-          <p>Cloud-deployed HR assistant with LangGraph agent routing (PTO, HR ticketing, RAG, website extraction) across 19 tenants. 7-stage PDF-to-vector ingestion pipeline, LLM provider fallback chains, RAG evaluation with quality gates, and 20+ GitHub Actions workflows on Cloud Run.</p>
-          <a href="https://github.com/MLOpsGroup9/FrontShiftAI" class="work-link" target="_blank" rel="noopener">view project</a>
+          <p>Live RAG assistant for U.S. visa questions, answered from official USCIS pages with citations. Started as a 3-person class project; I rebuilt and deployed it on my own. Hybrid dense + BM25 retrieval fused with RRF, a local cross-encoder reranker, and a CI release gate on RAGAS evals: 0.92 faithfulness on answerable questions and 14/15 on an adversarial safety set. Runs on Modal + Vercel for ~$0/month.</p>
+          <a href="https://github.com/Raghavgali/VisaWise" class="work-link" target="_blank" rel="noopener">view project</a> &nbsp; <a href="https://visa-wise-six.vercel.app" class="work-link" target="_blank" rel="noopener">live demo</a>
+        </div>
+        <div class="work-side">
+          <span class="tag">LangGraph</span>
+          <span class="tag">LanceDB</span>
+          <span class="tag">RAGAS</span>
+          <span class="tag">FastAPI</span>
+        </div>
+      </div>
+    </details>
+
+    <details class="work-row fade-in">
+      <summary>
+        <span class="work-name">FrontShiftAI</span>
+        <span class="work-domain">Multi-agent voice RAG platform</span>
+        <span class="work-proof"><b>6-person capstone</b> · solo overhaul</span>
+        <span class="work-toggle">+</span>
+      </summary>
+      <div class="work-body">
+        <div>
+          <p>6-person capstone: an HR assistant for deskless workers with LangGraph routing across PTO, HR ticketing, RAG and website-extraction agents. 7-stage PDF-to-vector ingestion pipeline, RAG evaluation gates, and 20 GitHub Actions workflows. After the capstone I did a solo reliability overhaul: per-tenant data isolation (shown on 19 seeded companies), exactly-once writes, refresh-token rotation and LLM circuit breakers.</p>
+          <a href="https://github.com/MLOpsGroup9/FrontShiftAI" class="work-link" target="_blank" rel="noopener">view capstone</a> &nbsp; <a href="https://github.com/Raghavgali/FrontShiftAI" class="work-link" target="_blank" rel="noopener">view overhaul</a>
         </div>
         <div class="work-side">
           <span class="tag">FastAPI</span>
@@ -1093,12 +1115,12 @@
       <summary>
         <span class="work-name">BAF Fraud Detection</span>
         <span class="work-domain">MLOps / classification</span>
-        <span class="work-proof"><b>~0.90 ROC-AUC</b> @ 5% FPR</span>
+        <span class="work-proof"><b>~0.89 ROC-AUC</b> @ 5% FPR</span>
         <span class="work-toggle">+</span>
       </summary>
       <div class="work-body">
         <div>
-          <p>Production-shaped fraud detection on 1M bank-account-opening applications (~1.1% fraud prevalence). Engineered 30+ behavioral features, trained XGBoost with training-only SMOTE, and selected the decision threshold from the ROC curve at a fixed 5% FPR budget: ~0.55 recall and ~0.90 ROC-AUC at the operating point. Full local MLOps stack on one docker-compose file: MLflow registry with gated @champion promotion, FastAPI serving, Prometheus/Grafana monitoring, Evidently drift detection, and GitHub Actions CI.</p>
+          <p>Production-shaped fraud detection on 1M bank-account-opening applications (~1.1% fraud prevalence). Engineered 30+ behavioral features, trained XGBoost with training-only SMOTE, and selected the decision threshold from the ROC curve at a fixed 5% FPR budget: ~0.55 recall and ~0.89 ROC-AUC at the operating point. Full local MLOps stack on one docker-compose file: MLflow registry with gated @champion promotion, FastAPI serving, Prometheus/Grafana monitoring, Evidently drift detection, and GitHub Actions CI.</p>
           <a href="https://github.com/Raghavgali/BAF-Fraud-Detection" class="work-link" target="_blank" rel="noopener">view project</a>
         </div>
         <div class="work-side">
@@ -1127,27 +1149,6 @@
           <span class="tag">LoRA</span>
           <span class="tag">DDP</span>
           <span class="tag">W&amp;B</span>
-        </div>
-      </div>
-    </details>
-
-    <details class="work-row fade-in">
-      <summary>
-        <span class="work-name">VisaWise</span>
-        <span class="work-domain">Policy RAG</span>
-        <span class="work-proof"><b>+13%</b> context recall</span>
-        <span class="work-toggle">+</span>
-      </summary>
-      <div class="work-body">
-        <div>
-          <p>RAG chatbot for U.S. immigration policy with hybrid retrieval (70% vector / 30% BM25) on BGE embeddings + Pinecone, Llama-3-8B generation, and a RAGAS evaluation framework. Weight tuning lifted context recall by 13% over a vector-only baseline.</p>
-          <a href="https://github.com/Raghavgali/Visa-Wise" class="work-link" target="_blank" rel="noopener">view project</a>
-        </div>
-        <div class="work-side">
-          <span class="tag">LlamaIndex</span>
-          <span class="tag">Pinecone</span>
-          <span class="tag">Hybrid Retrieval</span>
-          <span class="tag">RAGAS</span>
         </div>
       </div>
     </details>
@@ -1201,14 +1202,14 @@
 
       <div class="hack-card">
         <div class="hack-place">2nd</div>
-        <div class="hack-event">bu questrom hackathon 2026 · solo build</div>
+        <div class="hack-event">bu questrom hackathon 2026 · team</div>
         <h3>Responza</h3>
-        <p>Multilingual AI voice triage for city 911/311 services across 4 languages: Vapi orchestration, Deepgram Nova-3 STT, ElevenLabs TTS, and LLM tool-calling that hands true emergencies to 911 and files everything else as structured 311 tickets routed across ~40 Boston departments onto a live React operator dashboard.</p>
+        <p>Multilingual AI voice triage for city 911/311 services across 4 languages: Vapi orchestration, Deepgram Nova-3 STT, ElevenLabs TTS, and LLM tool-calling that hands true emergencies to 911 and files everything else as structured 311 tickets routed across ~40 Boston departments. I built the voice agent, the LLM tool calling and the FastAPI backend.</p>
         <div class="exp-tags">
           <span class="tag">Vapi</span>
           <span class="tag">Deepgram</span>
           <span class="tag">FastAPI</span>
-          <span class="tag">React</span>
+          <span class="tag">LLM tool calling</span>
         </div>
         <a href="https://github.com/Raghavgali/Responza" class="work-link" target="_blank" rel="noopener">view project</a>
       </div>
@@ -1217,7 +1218,7 @@
         <div class="hack-place">top 3</div>
         <div class="hack-event">world2data track · hacknation, 1500+ builders</div>
         <h3>RoboSight</h3>
-        <p>AI/ML architect for a 3-model parallel vision pipeline (YOLO, SAM3, LFM2.5-VL) on Modal GPUs, with a temporal signal compiler and human-in-the-loop calibration for robot navigation ground truth. Placed top 3 across 1500+ builders from 60 countries.</p>
+        <p>AI/ML architect for a 3-model parallel vision pipeline (YOLO, SAM3, LFM2.5-VL) on Modal GPUs, with a temporal signal compiler and human-in-the-loop calibration for robot navigation ground truth. Top 3 in the World2Data track at HackNation (1,500+ builders from 60 countries).</p>
         <div class="exp-tags">
           <span class="tag">YOLO</span>
           <span class="tag">SAM3</span>
@@ -1253,9 +1254,7 @@
           <div class="cap-tags">
             <span class="tag">LangGraph</span>
             <span class="tag">LangChain</span>
-            <span class="tag">Multi-Agent Systems</span>
-            <span class="tag">RAG &amp; Hybrid Retrieval</span>
-            <span class="tag">ChromaDB / Pinecone / FAISS</span>
+            <span class="tag">ChromaDB / LanceDB / Pinecone / FAISS</span>
             <span class="tag">RAGAS</span>
             <span class="tag">LoRA &amp; QLoRA</span>
             <span class="tag">Vision-Language Models</span>
@@ -1293,22 +1292,21 @@
     <details class="cap-row fade-in">
       <summary>
         <span class="cap-num">03</span>
-        <span class="cap-title">Data Science &amp; Analytics</span>
+        <span class="cap-title">Backend Engineering</span>
         <span class="work-toggle">+</span>
       </summary>
       <div class="cap-body">
         <span></span>
         <div class="cap-body-inner">
-          <p>From raw tables to decisions: feature engineering at SKU scale, segmentation and clustering, demand forecasting, and dashboards that answer specific business questions.</p>
+          <p>Python services that hold up under failure: async FastAPI backends with retries and timeouts, tenant-isolated data access, idempotent writes and token rotation, plus the CI that guards them.</p>
           <div class="cap-tags">
             <span class="tag">Python</span>
-            <span class="tag">SQL</span>
-            <span class="tag">Pandas / NumPy</span>
-            <span class="tag">Dask / PySpark</span>
-            <span class="tag">PCA / UMAP / K-Means</span>
-            <span class="tag">Time Series &amp; Forecasting</span>
-            <span class="tag">Tableau / Plotly</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">SQLAlchemy</span>
             <span class="tag">PostgreSQL</span>
+            <span class="tag">SQL</span>
+            <span class="tag">Docker</span>
+            <span class="tag">GitHub Actions</span>
           </div>
         </div>
       </div>
